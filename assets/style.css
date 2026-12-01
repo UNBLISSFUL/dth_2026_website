@@ -50,6 +50,7 @@ h4 {
 
 /* navigation bar */
 #navBar {
+  justify-content: space-between;
   padding: 12px 0;
 }
 
