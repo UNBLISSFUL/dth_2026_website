@@ -1,4 +1,4 @@
-# Page 3
+# Page three
 
 ## Penpot - A project for my major
 
