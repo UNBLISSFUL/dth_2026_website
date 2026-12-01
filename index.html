@@ -12,15 +12,27 @@
   <body>
     <header>
       <div id="navBar" class="flex defaultPageMargin">
-        <a class="blueText" href="./index.html">Lissas website</a>
+        <a class="blueText" href="./index.html">Lissa van Bui</a>
         <p id="totalCount" class="lightText"></p>
-        <nav>
-          <ul class="flex">
-            <!-- to add a page: create pages/my_page.md and add a link with ?page=my_page -->
+        <nav class="flex assignmentNav">
+          <a class="navLink" href="./index.html?page=page_five">Assignment 01</a>
+          <div class="dropdown">
+            <a class="navLink" href="./index.html?page=page_five">Assignment 02</a>
+            <div class="dropdown-items-container">
+                <div class="dropdown-items">
+                  <a class="navLink" href="./index.html?page=page_one">Page One</a>
+                  <a class="navLink" href="./index.html?page=page_two">Page Two</a>
+                  <a class="navLink" href="./index.html?page=page_three">Page Three</a>
+                </div>
+            </div>
+          </div>
+          <a class="navLink" href="./index.html?page=page_four">Assignment 03</a>
+<!--           <ul class="flex">
+        to add a page: create pages/my_page.md and add a link with ?page=my_page
             <li><a class="navLink" href="./index.html?page=page_one">Page One</a></li>
             <li><a class="navLink" href="./index.html?page=page_two">Page Two</a></li>
             <li><a class="navLink" href="./index.html?page=page_three">Page Three</a></li>
-          </ul>
+          </ul> -->
         </nav>
       </div>
       <div id="pageHero">

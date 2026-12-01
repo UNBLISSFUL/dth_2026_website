@@ -33,6 +33,7 @@ a {
 
 ul {
   list-style: none;
+  padding-inline-start: 0;
 }
 
 section {
@@ -49,7 +50,12 @@ h4 {
 
 /* navigation bar */
 #navBar {
-  justify-content: space-between;
+  padding: 12px 0;
+}
+
+.assignmentNav {
+  display: flex;
+  gap: 16px;
 }
 
 #navBar>a {
@@ -59,7 +65,7 @@ h4 {
 
 .navLink,
 .footerLinks {
-  margin-left: 20px;
+  /* margin-left: 20px; */
   transition: ease-in-out, 0.3s;
 }
 
@@ -247,4 +253,18 @@ main img {
 
 #page_two h2 { color: var(--red); }
 
+.dropdown-items-container {
+  display: none;
+  position: absolute;
+  background-color: white;
+}
 
+.dropdown-items {
+  display: flex;
+  flex-direction: column;
+  min-width: 120px;
+}
+
+.dropdown:hover .dropdown-items-container {
+  display: block;
+}
