@@ -28,8 +28,6 @@ Frankly, it’s quite hard to understand what exactly licenses allow and don’t
 
 - **My verdict**: I currently use Figma for most of my UI design and could likely leave it again. However, when I’m no longer a student, I will eventually be switching to the free plan of figma and no longer on the EDU plan. Here it would be much less limiting to switch to Penpot.
 
-</br>
-
 ## References
 Penpot. (n.d.). About us | Read about the team behind Penpot. Retrieved November 11, 2026, from https://penpot.app/about 
 
