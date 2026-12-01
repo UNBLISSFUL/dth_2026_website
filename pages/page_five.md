@@ -53,23 +53,23 @@ For my ranking of how bad it would be if they stopped working tomorrow, it would
 9. Music streaming
 10. Alarm
 
-**MitID** </br>
+### MitID
 It would probably be the worst to not have access to MitID as so many things are dependent on it. If it stopped working we would lose login access to do your taxes, citizen service sites, applying for education, healthcare sites, digital post, net banks, utility bills and likely more. 
 The workaround would probably be to either send a mail or call support.
 
-**MineAftaler** </br>
+### MineAftaler
 Second worst for me would be losing access to MineAftaler, which I’d already lose access to if MitID didn’t work. If it stopped working I wouldn’t be able to book my regular blood tests. More importantly I take prescribed medication, where two of them are hospital-funded and issued. In order to pick those up at the hospital, it is required to order your medicine through the app/website a week ahead. If unable, I would have to either send a secure mail or call the hospital.
 
-**E-mail** </br>
+### E-mail
 If my e-mail stopped working it would likely be quite troublesome. I might miss some important information and depending on the extent of how unusable my mail is, I might not be able to login to various sites. If my e-mail stopped working, most workarounds would involve other means of communication.
 
-**Cloud storage** </br>
+### Cloud storage
 Specifically for Google cloud storage, I would likely not be able to create new documents or send and receive new e-mails (Google, n.d.-c). I’d have to sort through my storage and either delete or transfer some files to regain access.
 
-**Social media** </br>
+### Social media
 Lastly I choose social media as one of the worst to lose. Most of my friends are overseas, so I mostly talk to them through Instagram or Tiktok. I don’t have their phone numbers so if they stopped working I wouldn’t be able to talk to my friends, except through e-mail.
 
-Reflection
+### Reflection
 Upon reflecting on these services, it’s clear that they’re not inherently neutral. While many of these services make everyday life considerably easier and more efficient, it also makes us incredibly dependent on them, leaving us very vulnerable. The publicly provided services might be subject to democratic oversight, but private ones like Instagram and Google are not. What matters is firstly, whether people using the services have a backup plan. Secondly, it matters who controls it as they have a lot of power and control in their hands, especially when responsible for critical digital infrastructure.
 
 ## Further exploration
