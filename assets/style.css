@@ -9,8 +9,10 @@
   --black: #000000;
   --blue: #5899e2;
   --light-blue: #d6eaff;
+  --dark-blue: #191970;
   --green: #9de38c;
   --purple: #ceaeea;
+  --lilac: #dcd0ff;
   --red: #f22c43;
   --yellow: #fddd0d;
   --projectFont: Lexend, Arial, sans-serif;
@@ -52,6 +54,7 @@ h4 {
 #navBar {
   justify-content: space-between;
   padding: 12px 0;
+  margin: 0 64px;
 }
 
 .assignmentNav {
@@ -87,9 +90,9 @@ h4 {
 /* hero banner */
 
 #pageHero {
-  background-image: url("./images/skagen.jpg");
+  background-image: url("./images/mojiko.jpg");
   background-size: cover;
-  background-position: center;
+  background-position: center 40%;
   background-repeat: no-repeat;
   height: 40vh;
 }
@@ -135,13 +138,13 @@ h1 {
 .carouselArt img {
   width: 100%;
   aspect-ratio: 2 / 1;
+  object-fit: cover;
   background-color: var(--light-blue);
 }
 
 #carouselBtnContainer {
   width: 100%;
   justify-content: center;
-  margin-top: 20px;
 }
 
 .carouselBtn {
@@ -167,7 +170,7 @@ h1 {
 /* footer */
 
 footer {
-  background-color: var(--light-blue);
+  background-color: var(--lilac);
   margin: 0;
 }
 
@@ -180,8 +183,6 @@ footer {
   padding: 0;
 }
 
-
-
 /* style classes */
 
 .flex {
@@ -191,11 +192,11 @@ footer {
 }
 
 .defaultPageMargin {
-  margin: 0 10%;
+  margin: 0 25%;
 }
 
 .blueText {
-  color: var(--blue);
+  color: var(--dark-blue);
 }
 
 .redText {
@@ -256,7 +257,27 @@ main img {
   transform: scale(1);
 }
 
-#page_two h2 { color: var(--red); }
+#page_one h2:first-of-type { color: var(--green); }
+#page_two h2:first-of-type { color: var(--red); }
+
+
+#page_four #carouselMain, #page_five #carouselMain {
+  display: none;
+}
+
+#page_one h2, #page_two h2, #page_three h2, #page_four h2, #page_five h2 {
+  padding-top: 32px;
+}
+
+#page_five h3 { 
+  font-size: 15px;
+  margin-bottom: 0;
+  font-weight: 550;
+}
+
+#page_five p {
+  margin-top: 0;
+}
 
 .dropdown-items-container {
   display: none;
